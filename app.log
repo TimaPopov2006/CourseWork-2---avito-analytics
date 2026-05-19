@@ -1,0 +1,41 @@
+2026-05-14 23:33:46,776 INFO sqlalchemy.engine.Engine SELECT DATABASE()
+2026-05-14 23:33:46,777 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,777 INFO sqlalchemy.engine.Engine SELECT @@sql_mode
+2026-05-14 23:33:46,777 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,778 INFO sqlalchemy.engine.Engine SELECT @@lower_case_table_names
+2026-05-14 23:33:46,778 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,778 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-05-14 23:33:46,779 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`users`
+2026-05-14 23:33:46,779 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,780 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`avito_accounts`
+2026-05-14 23:33:46,781 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,782 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`listings`
+2026-05-14 23:33:46,782 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,784 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`placement_services`
+2026-05-14 23:33:46,784 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,785 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`promotion_services`
+2026-05-14 23:33:46,785 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,786 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`appearance_services`
+2026-05-14 23:33:46,786 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,788 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`daily_stats`
+2026-05-14 23:33:46,788 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,789 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`recommendations`
+2026-05-14 23:33:46,789 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,790 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`service_type_catalog`
+2026-05-14 23:33:46,790 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,791 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`import_logs`
+2026-05-14 23:33:46,791 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,793 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`listing_analytics_cache`
+2026-05-14 23:33:46,793 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,794 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`listing_revenues`
+2026-05-14 23:33:46,794 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,796 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`listing_forecasts`
+2026-05-14 23:33:46,796 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,797 INFO sqlalchemy.engine.Engine DESCRIBE `avito_analytics_new`.`listing_history_summaries`
+2026-05-14 23:33:46,797 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-05-14 23:33:46,799 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Started server process [24348]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58229 - "GET /listings/add HTTP/1.1" 200 OK

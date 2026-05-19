@@ -1,0 +1,266 @@
+================================================================================
+AVITO ANALYTICS - ПОЛНАЯ СТРУКТУРА ПРОЕКТА
+================================================================================
+
+КОРНЕВАЯ ДИРЕКТОРИЯ: d:\скрипты\проект курсовая\project\
+
+================================================================================
+ОСНОВНЫЕ ФАЙЛЫ (CORE - 8 модулей Python)
+================================================================================
+
+📄 main.py (1880 строк)
+   └─ Главный файл приложения FastAPI
+   └─ 45+ REST API endpoints
+   └─ HTML страницы и статика
+   └─ Excel импорт/экспорт
+   └─ Маршрутизация запросов
+
+📄 models.py (267 строк)
+   └─ 14 SQLAlchemy ORM моделей
+   └─ Таблицы БД и отношения
+   └─ Индексирование
+   └─ Каскадное удаление
+
+📄 schemas.py (228 строк)
+   └─ 25+ Pydantic валидационные схемы
+   └─ Request/Response типы
+   └─ Конфигурация сериализации
+
+📄 database.py (27 строк)
+   └─ MySQL соединение (PyMySQL)
+   └─ Connection pooling
+   └─ Session управление
+
+📄 auth.py (70 строк)
+   └─ JWT токены (HS256)
+   └─ Хеширование пароля (PBKDF2-SHA256)
+   └─ Валидация учётных данных
+   └─ Аутентификация/Авторизация
+
+📄 analytics.py (1061 строк)
+   └─ 16+ функций расчёта метрик
+   └─ ROI, CPC, Margin, Payback Days
+   └─ Рекомендации AI
+   └─ Дашборды и графики
+   └─ Phase 3: Break-even, CPC trend, Funnel, Forecast
+
+📄 avito_service.py (624 строк)
+   └─ OAuth2 интеграция с Avito API
+   └─ Синхронизация объявлений
+   └─ Статистика импорт
+   └─ Управление токенами
+
+📄 avito_api.py (149 строк)
+   └─ API взаимодействие с Avito
+   └─ Заглушка для реальной интеграции
+   └─ Демо-данные
+
+================================================================================
+БАЗА ДАННЫХ
+================================================================================
+
+📄 database.sql (265 строк)
+   └─ DDL: 14 таблиц
+   └─ Индексы и оптимизация
+   └─ Foreign Keys с CASCADE
+   └─ Service catalog seed data (12 услуг Avito)
+
+📄 database_update.sql
+   └─ Миграции и обновления схемы
+
+================================================================================
+FRONTEND - HTML ШАБЛОНЫ (7 файлов)
+================================================================================
+
+templates/
+├── base.html              → Base layout (Bootstrap 5.3)
+├── login.html             → Вход в систему
+├── register.html          → Регистрация
+├── dashboard.html         → Главный дашборд (6 KPI карточек)
+├── listings.html          → Список объявлений (таблица + фильтры)
+├── listing_add.html       → Создание объявления / Excel импорт
+└── listing_detail.html    → Деталь объявления (4 вкладки + графики)
+
+STATIC - CSS & JavaScript
+├── css/style.css          → Кастомный CSS (300+ строк)
+│   ├─ KPI карточки (градиенты)
+│   ├─ Bootstrap 5 переопределения
+│   ├─ Темы и цвета
+│   └─ Адаптивность
+└── js/main.js             → Главный JS (277 строк)
+    ├─ AvitoAPI клиент
+    ├─ Авторизация на фронте
+    ├─ Форматирование (валюта, дата, ROI)
+    ├─ Уведомления
+    └─ Chart.js конфигурация
+
+================================================================================
+ТЕСТИРОВАНИЕ (5 файлов)
+================================================================================
+
+📄 test_avito_all.py (500+ строк)
+   ├─ Fixtures: test_db, test_user, test_listing
+   ├─ TestAuthentication (пароли, токены)
+   ├─ TestExcelTemplate (структура 4 листов)
+   ├─ TestModels (создание сущностей)
+   ├─ TestAnalytics (расчёты)
+   ├─ TestDataValidation (корректность)
+   └─ TestEdgeCases (граничные случаи)
+
+📄 test_avito_api.py
+   └─ Тесты Avito API интеграции
+
+📄 test_avito_stats.py
+   └─ Тесты импорта статистики
+
+📄 test_phase3_frontend.py
+   └─ Frontend тесты Phase 3 функций
+
+📄 test_sync.py
+   └─ Синхронизация данных
+
+================================================================================
+УТИЛИТЫ & СКРИПТЫ (8 файлов)
+================================================================================
+
+📄 add_test_user.py        → Добавить тестового пользователя
+📄 check_stats_endpoint.py → Проверить эндпоинт статистики
+📄 cleanup_avito.py        → Очистить Avito данные
+📄 debug_avito.py          → Отладка Avito интеграции
+📄 find_user_id.py         → Поиск ID пользователя
+📄 fix_user_id.py          → Исправить ID пользователя
+📄 init_db.py              → Инициализация БД
+
+================================================================================
+ДОКУМЕНТАЦИЯ (8 файлов)
+================================================================================
+
+DOCUMENTATION/
+├── 01_OVERVIEW.md              → [ИСХОДНАЯ] Обзор проекта
+├── 02_ARCHITECTURE.md          → [ИСХОДНАЯ] Архитектура
+├── 03_BACKEND.md               → [ТОК] Бэкенд детально
+├── 04_FRONTEND.md              → [ТОК] Фронтенд детально
+├── 05_DATABASE.md              → [ТОК] БД схема (14 таблиц)
+├── 06_API.md                   → [ТОК] REST API (45+ endpoints)
+├── 07_ANALYTICS.md             → [ТОК] Аналитика (16+ функций)
+├── 08_SECURITY.md              → [ТОК] Безопасность
+├── REAL_ARCHITECTURE.md        → Архитектурные решения
+└── REAL_OVERVIEW.md            → Полный обзор
+
+================================================================================
+КОНФИГУРАЦИЯ & ЗАВИСИМОСТИ
+================================================================================
+
+📄 requirements.txt
+   ├─ fastapi==0.104.1
+   ├─ uvicorn[standard]==0.24.0
+   ├─ sqlalchemy==2.0.23
+   ├─ pymysql==1.1.0
+   ├─ cryptography==41.0.7
+   ├─ pydantic==2.5.0
+   ├─ python-jose[cryptography]==3.3.0
+   ├─ passlib[bcrypt]==1.7.4
+   ├─ python-multipart==0.0.6
+   ├─ Jinja2==3.1.2
+   ├─ requests==2.31.0
+   ├─ openpyxl==3.1.5
+   ├─ pytest==7.4.3
+   └─ httpx==0.25.2
+
+================================================================================
+ПРОИЗВОДСТВО (не коммитится)
+================================================================================
+
+venv/                      → Python виртуальное окружение
+.pytest_cache/             → Кэш тестов
+__pycache__/               → Скомпилированный Python
+
+================================================================================
+СТАТИСТИКА ПРОЕКТА
+================================================================================
+
+ВСЕГО ФАЙЛОВ:              45+
+PYTHON КОДА:               5,634 строк
+  - Core модули:           2,982 строк
+  - Тесты:                 1,200+ строк
+  - Утилиты:               300+ строк
+
+HTML ШАБЛОНОВ:             7 (Jinja2)
+CSS:                       300+ строк (Bootstrap 5.3 + custom)
+JAVASCRIPT:                277 строк (vanilla JS + Chart.js)
+
+ТАБЛИЦ БД:                 14
+  - Основные:              4 (users, listings, placement/promotion/appearance)
+  - Операционные:          3 (daily_stats, revenues, forecasts)
+  - Кэш & система:         7 (cache, recommendations, imports, history, catalog)
+
+API ENDPOINTS:             45+ (категоризированы)
+  - HTML страницы:         7
+  - Аутентификация:        2
+  - Объявления:            5
+  - Услуги:                3
+  - Статистика:            8
+  - Аналитика (Phase 3):   5
+  - История (Phase 4):     3
+  - Excel:                 2
+  - Авито интеграция:      2
+  - Дашборды:              4
+
+АНАЛИТИЧЕСКИЕ ФУНКЦИИ:    16+
+  - Базовые метрики:       6 (views, contacts, roi, cpc, margin, payback)
+  - Дашборды:              4 (summary, revenue-chart, efficiency, matrix)
+  - Phase 3:               5 (break-even, cpc-trend, funnel, forecast, active)
+  - История:               2 (is_old, history_summary)
+
+МОДЕЛИ (ORM):              14
+  - Пользователи:          2 (User, AvitoAccount)
+  - Объявления:            4 (Listing, + services)
+  - Статистика:            3 (DailyStat, Revenue, Forecast)
+  - Система:               5 (Cache, Recommendations, ImportLogs, ServiceCatalog, History)
+
+PYDANTIC СХЕМЫ:            25+
+  - Auth:                  3 (UserRegister, UserLogin, UserResponse)
+  - Listings:              5 (ListingCreate, Response, Detail, Matrix)
+  - Services:              3 (Placement, Promotion, Appearance)
+  - Analytics:             10+ (DailyStat, Analytics, Forecast, Revenue, etc.)
+
+ПАКЕТЫ (libraries):        15
+  - FastAPI ecosystem:     2 (fastapi, uvicorn)
+  - Database:              3 (sqlalchemy, pymysql, cryptography)
+  - Auth:                  2 (python-jose, passlib)
+  - Validation:            1 (pydantic)
+  - Frontend:              2 (Jinja2, requests)
+  - File handling:         2 (openpyxl, python-multipart)
+  - Testing:               2 (pytest, httpx)
+  - Other:                 1 (Chart.js via CDN)
+
+================================================================================
+РАЗВЁРТЫВАНИЕ
+================================================================================
+
+Production стек:
+  - Server: Uvicorn (ASGI)
+  - DB: MySQL 8.0 (remote)
+  - Frontend: Jinja2 templates + Bootstrap 5.3
+  - Auth: JWT (HS256) + PBKDF2-SHA256 passwords
+  - API: REST с row-level security
+  - Static: CSS/JS минифицирован
+
+Development:
+  - Database: MySQL на локальной машине
+  - Server: uvicorn с --reload
+  - Debug: echo=True в database.py
+  - Logs: Печать в консоль
+
+================================================================================
+ВЕРСИОНИРОВАНИЕ
+================================================================================
+
+Phase 1: Базовая структура (Listing CRUD)
+Phase 2: Услуги и статистика (Services, DailyStat)
+Phase 3: Аналитика (Break-even, CPC, Funnel, Forecast)
+Phase 4: История (HistorySummary для старых объявлений)
+
+Текущая версия: 1.0.0 (все phases реализованы)
+
+================================================================================
